@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CB - Cyber Batutinhas</title>
+    
+    <!-- W3.CSS + Font Awesome -->
+    <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    
+    <style>
+        body, h1,h2,h3,h4,h5,h6 {font-family: "Montserrat", sans-serif}
+        body, html {height: 100%; margin: 0; background: #000; color: #fff; overflow: hidden;}
+
+        /* Sidebar */
+        .w3-sidebar {
+            width: 120px;
+            background: #222;
+            position: fixed;
+            height: 100%;
+            z-index: 1;
+        }
+
+        /* Conteúdo principal */
+        .main-content {
+            margin-left: 120px;
+            height: 100vh;
+            overflow-y: auto;
+            padding: 20px;
+        }
+
+        /* Seções */
+        .section {
+            display: none;
+            min-height: 100vh;
+            padding: 20px;
+        }
+        .section.active {
+            display: block;
+        }
+
+        /* Icone CB */
+        .cb-icon {
+            width: 35px; height: 35px;
+            background: transparent; color: #fff;
+            border-radius: 50%;
+            display: flex; justify-content: center; align-items: center;
+            font-weight: bold; font-size: 18px;
+            margin: 0 auto;
+        }
+
+        /* Slideshow */
+        .slideshow-container {position: relative; max-width: 600px; margin: 0 auto;}
+        .slide {display: none;}
+        .slide.active {display: block;}
+        .vertical-buttons {
+            position: absolute; right: -60px; top: 50%;
+            transform: translateY(-50%);
+        }
+    </style>
+</head>
+<body class="w3-black">
+
+<!-- SIDEBAR -->
+<nav class="w3-sidebar w3-bar-block w3-center">
+    <a href="#home"     class="w3-bar-item w3-button w3-padding-large w3-hover-gray w3-hover-text-cyan" onclick="openSection(event, 'home')">
+        <i class="fa fa-home w3-xxlarge"></i><p>HOME</p>
+    </a>
+    <a href="#sobre"    class="w3-bar-item w3-button w3-padding-large w3-hover-gray w3-hover-text-cyan" onclick="openSection(event, 'sobre')">
+        <i class="fa fa-users w3-xxlarge"></i><p>SOBRE</p>
+    </a>
+    <a href="#oquee"    class="w3-bar-item w3-button w3-padding-large w3-hover-gray w3-hover-text-cyan" onclick="openSection(event, 'oquee')">
+        <i class="cb-icon">CB</i><p>O QUE É<br>CB?</p>
+    </a>
+    <a href="#faq"      class="w3-bar-item w3-button w3-padding-large w3-hover-gray w3-hover-text-cyan" onclick="openSection(event, 'faq')">
+        <i class="fa fa-question-circle w3-xxlarge"></i><p>DÚVIDAS</p>
+    </a>
+    <a href="#contato"  class="w3-bar-item w3-button w3-padding-large w3-hover-gray w3-hover-text-cyan" onclick="openSection(event, 'contato')">
+        <i class="fa fa-envelope w3-xxlarge"></i><p>CONTATO</p>
+    </a>
+</nav>
+
+<!-- CONTEÚDO PRINCIPAL -->
+<div class="main-content">
+
+    <!-- HOME -->
+    <div id="home" class="section active">
+        <div class="w3-row w3-round-large w3-margin-bottom" style="background-color: #1d1c1c; padding: 20px;">
+            <figure class="w3-center">
+                <img src="img/CB_PERFIL.jpg" class="w3-image w3-round-large w3-margin" alt="Logo do Cyber Batutinhas" width="15%">
+                <figcaption><h2>CB É DE CÊ BÃO</h2></figcaption>
+            </figure>
+        </div>
+
+        <!-- Vídeos do YouTube -->
+        <div class="w3-row-padding w3-center w3-margin-top">
+            <div class="w3-third w3-margin-bottom">
+                <iframe width="100%" height="215" src="https://www.youtube.com/embed/fNdt8ejH_V8" frameborder="0" allowfullscreen></iframe>
+                <br>DESAFIO DO UNO SÓ COM ALEATORIOS BRAWL STARS
+            </div>
+            <div class="w3-third w3-margin-bottom">
+                <iframe width="100%" height="215" src="https://www.youtube.com/embed/sThWLTfo1Yk" frameborder="0" allowfullscreen></iframe>
+                <br>O CAMINHO MAIS INTELIGENTE PARA GANHAR 10.000 TROFÉUS
+            </div>
+            <div class="w3-third w3-margin-bottom">
+                <iframe width="100%" height="215" src="https://www.youtube.com/embed/eX68QYro9ns" frameborder="0" allowfullscreen></iframe>
+                <br>TESTANDO AS PIORES BUILD
+            </div>
+        </div>
+
+        <h1 class="w3-center w3-margin-top" style="background-color: #f5413d; padding: 10px;">BRAWLERS MAIS UTILIZADOS ATUALMENTE</h1>
+        <div class="w3-responsive">
+            <table class="w3-table w3-bordered w3-centered">
+                <tr><th>Brawler</th><th>Taxa de vitória</th><th>Taxa de uso</th></tr>
+                <tr><td>Ziggy</td><td>69.5%</td><td>1.34%</td></tr>
+                <tr><td>Trunk</td><td>69.0%</td><td>0.94%</td></tr>
+                <tr><td>Mina</td><td>68.1%</td><td>3.14%</td></tr>
+            </table>
+        </div>
+
+        <h1 class="w3-center w3-margin-top" style="background-color: #f5413d; padding: 10px;">VÍDEOS QUE MERECEM SER VISTOS</h1>
+        <div class="slideshow-container w3-center">
+            <video class="slide active" width="576" height="576" controls muted>
+                <source src="img/ssstik.io_@cyber.batutinha_1763834186825.mp4" type="video/mp4">
+            </video>
+            <video class="slide" width="576" height="576" controls muted>
+                <source src="img/ssstik.io_@cyber.batutinha_1763834607432.mp4" type="video/mp4">
+            </video>
+            <video class="slide" width="576" height="576" controls muted>
+                <source src="img/ssstik.io_@cyber.batutinha_1763834759752.mp4" type="video/mp4">
+            </video>
+            <video class="slide" width="576" height="576" controls muted>
+                <source src="img/ssstik.io_@cyber.batutinha_1763834870474.mp4" type="video/mp4">
+            </video>
+            <video class="slide" width="576" height="576" controls muted>
+                <source src="img/ssstik.io_@cyber.batutinha_1763836491937.mp4" type="video/mp4">
+            </video>
+            <video class="slide" width="576" height="576" controls muted>
+                <source src="img/VID_20250327_192015.mp4" type="video/mp4">
+            </video>
+
+            <div class="vertical-buttons">
+                <button class="w3-button w3-red" onclick="plusDivs(-1)">▲</button>
+                <button class="w3-button w3-red" onclick="plusDivs(1)">▼</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- SOBRE -->
+    <div id="sobre" class="section">
+        <h1 class="w3-center w3-round-large" style="background-color: #f5413d; padding: 15px;">Sobre nós</h1>
+        <div class="w3-container w3-padding">
+<p>O Cyber Batutinhas nasceu de uma simples brincadeira entre amigos — algo leve, divertido e cheio de personalidade. Com o tempo, essa energia cresceu, ganhou forma e mostrou que tinha um valor especial: unir as pessoas. Hoje, o CB é uma comunidade aberta, receptiva e construída por todos que acreditam na força da comunidade, na troca verdadeira entre os membros e na vontade de evoluir lado a lado.
+</p>
+<p>O nosso lema é claro: CB é de CÊ BÃO. Aqui a diversão importa, mas o respeito, a escuta e o acolhimento da comunidade importam ainda mais. Queremos entender, ouvir e criar junto com quem chega, porque acreditamos que juntos fazemos a força e que toda voz tem espaço para brilhar.
+</p>
+<p>Atualmente, o CB funciona como um grupo em ascensão, já com elementos de marca própria e uma equipe focada no competitivo. Mesmo passando por uma pausa temporária no cenário profissional, estamos trabalhando para retornar em breve — mais fortes, mais preparados e mais batutinhas do que nunca.
+</p>
+<div>
+    <ul class="w3-ul w3-border" style="background-color: #1d1c1c;">
+<li><h2>
+Produzimos conteúdos variados que fazem a essência do CB acontecer todos os dias:
+</h2></li>
+<li>✔️ Memes</li>
+<li>✔️ Gameplays</li>
+<li>✔️ Edições rápidas</li>
+<li>✔️ Humor</li>
+<li>✔️ Notícias e atualizações</li>
+<li>✔️ Teorias e curiosidades</li>
+</ul>
+</div>
+<p>Embora nosso começo seja focado em Brawl Stars, nossa visão vai além: queremos seguir o caminho de grandes organizações como a LOUD, expandindo para vários jogos, produzindo conteúdo de alto nível, fortalecendo a marca e voltando ao competitivo com impacto real.
+</p>
+<p>Mais do que criadores, somos uma comunidade feita pelo povo e para o povo.
+Aqui, ninguém é apenas espectador — todo mundo faz parte. Queremos que quem chega se sinta animado, incluído e com vontade de participar dessa jornada.
+</p>
+<P>Cyber Batutinhas — uma comunidade, uma marca, um movimento. E acima de tudo: CB é de CÊ BÃO.
+</P>
+        </div>
+    </div>
+
+    <!-- O QUE É CB -->
+    <div id="oquee" class="section">
+<h1 class="w3-container w3-round-large w3-center main" style="background-color: #f5413d;">O QUE É CB?</h1>
+<div class="main">
+    <div class="w3-container w3-center">
+    <iframe width="50%" height="250px"
+        src="https://www.youtube.com/embed/FWNo6IJtrnI"
+        frameborder="0"
+        allowfullscreen>
+    </iframe>
+    <div class="w3-panel w3-round-large" style="background-color: #1d1c1c;">
+    <p> O CB é uma comunidade viva. Não é apenas um nome ou um canal — é um espaço para quem joga, cria, ri, aprende e participa. Surgiu de uma simples zoeira entre amigos, mas logo percebemos que ali havia algo maior: uma referência de união, diversão e autenticidade.
+</p>
+<p>Hoje, o CB é para todo mundo. Se você curte jogar, se divertir, assistir memes ou comentar teorias — aqui é o seu lugar. Nosso lema faz parte de quem somos: “CB é de CÊ BÃO.” Porque a gente faz questão de mostrar que, juntos, somos mais fortes — e que ninguém aqui está de fora.
+</p>
+</div>
+</div>
+</div>
+    </div>
+
+    <!-- FAQ -->
+    <div id="faq" class="section">
+        <h1 class="w3-center" style="background-color: #f5413d; padding: 15px;">DÚVIDAS</h1>
+        <div class="w3-container w3-padding-large">
+            <div class="w3-dropdown-hover w3-margin-bottom">
+                <button class="w3-button w3-black w3-large">O que é CB?</button>
+                <div class="w3-dropdown-content w3-bar-block w3-border w3-red">
+                    <p class="w3-bar-item">CB É DE CÊ BÃO. É o nosso lema e a essência da comunidade.</p>
+                </div>
+            </div>
+            <!-- repita os outros dropdowns aqui exatamente como estavam -->
+            <div class="w3-dropdown-hover w3-margin-bottom">
+                <button class="w3-button w3-black w3-large">Como participar da comunidade?</button>
+                <div class="w3-dropdown-content w3-bar-block w3-border w3-red">
+                    <p class="w3-bar-item">Basta entrar no nosso Discord: <a href="https://discord.gg/YJxyFqtfmj" target="_blank">clique aqui</a></p>
+                </div>
+            </div>
+    <div class="w3-dropdown-hover main">
+  <button class="w3-button"style="background-color: #1d1c1c;">O CB é só sobre Brawl Stars?</button>
+  <div class="w3-dropdown-content w3-bar-block w3-border">
+    <i class="w3-bar-item" style="background-color: #f5413d;">Não! Embora nosso conteúdo atual seja focado em Brawl Stars, o CB nasceu para ir além. Queremos crescer como comunidade, marca e equipe competitiva em vários jogos no futuro — assim como organizações que começaram em um game e depois expandiram.</i>
+  </div>
+</div>
+<div class="w3-dropdown-hover main">
+  <button class="w3-button"style="background-color: #1d1c1c;">O CB tem time competitivo?</button>
+  <div class="w3-dropdown-content w3-bar-block w3-border">
+    <i class="w3-bar-item" style="background-color: #f5413d;">Temos sim! Atualmente estamos em pausa, mas já tivemos uma equipe ativa no competitivo de Brawl Stars. Estamos trabalhando para voltar em breve, mais organizados e preparados para representar o CB do jeito que a comunidade merece.</i>
+  </div>
+</div>
+<div class="w3-dropdown-hover main">
+  <button class="w3-button"style="background-color: #1d1c1c;">O CB aceita criadores de conteúdo?</button>
+  <div class="w3-dropdown-content w3-bar-block w3-border">
+    <i class="w3-bar-item" style="background-color: #f5413d;">Sim! Qualquer pessoa que queira criar, participar, colaborar ou aparecer junto com o CB é bem-vinda. Seja com memes, gameplay, edições, teorias ou humor — se você quer somar, o CB abre espaço.</i>
+  </div>
+</div>
+        </div>
+    </div>
+    <!-- CONTATO -->
+    <div id="contato" class="section">
+        <h1 class="w3-center w3-round-large" style="background-color: #f5413d; padding: 15px;">CONTATO</h1>
+        <div class="w3-container w3-center w3-padding-large">
+            <p><i class="fa fa-map-marker fa-fw w3-xxlarge"></i> São Paulo, Brasil</p>
+            <p><i class="fa-brands fa-tiktok fa-fw w3-xxlarge"></i> TikTok: <a href="https://www.tiktok.com/@cyber.batutinha" target="_blank">@cyber.batutinha</a></p>
+            <p><i class="fa fa-envelope fa-fw w3-xxlarge"></i> Email: cyberbatutinha13@gmail.com</p>
+        </div>
+    </div>
+
+</div>
+
+<!-- JavaScript para trocar seções -->
+<script>
+function openSection(evt, sectionName) {
+    var i, sections = document.getElementsByClassName("section");
+    for (i = 0; i < sections.length; i++) {
+        sections[i].classList.remove("active");
+    }
+    document.getElementById(sectionName).classList.add("active");
+    
+    // Remove a classe active do botão anterior (opcional, para efeito visual)
+    var links = document.querySelectorAll(".w3-sidebar a");
+    links.forEach(link => link.style.backgroundColor = "");
+    evt.currentTarget.style.backgroundColor = "#f5413d";
+}
+
+// Slideshow dos vídeos
+var slideIndex = 1;
+showDivs(slideIndex);
+
+function plusDivs(n) {
+    showDivs(slideIndex += n);
+}
+
+function showDivs(n) {
+    var i;
+    var x = document.getElementsByClassName("slide");
+    if (n > x.length) {slideIndex = 1}
+    if (n < 1) {slideIndex = x.length}
+    for (i = 0; i < x.length; i++) {
+        x[i].classList.remove("active");
+        x[i].pause();
+        x[i].currentTime = 0;
+    }
+    x[slideIndex-1].classList.add("active");
+}
+
+// Desmutar ao clicar no vídeo
+document.querySelectorAll(".slide").forEach(video => {
+    video.addEventListener("click", function() {
+        this.muted = false;
+        this.play();
+    });
+});
+</script>
+
+</body>
+</html>
